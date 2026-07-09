@@ -13,15 +13,15 @@ const HeroSection = () =>{
     <p>Also Available On</p>
     
     <div className="brand-icons">
-        <img src="/images/amazon.png" alt="amazon-logo" />
-        <img src="/images/flipkart.png" alt="flipkart-logo" />
+        <img src={`${import.meta.env.BASE_URL}images/amazon.png`} alt="amazon-logo" />
+        <img src={`${import.meta.env.BASE_URL}images/flipkart.png`} alt="flipkart-logo" />
 
     </div>
 
 </div>
 </div>
 <div className="hero-image">
-    <img src="/images/shoe_image.png" alt="shoe-logo" />
+    <img src={`${import.meta.env.BASE_URL}images/shoe_image.png`} alt="shoe-logo" />
 </div>
     </main>
     );
